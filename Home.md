@@ -1,7 +1,7 @@
 Welcome to the hugo-fuse-search wiki!
 
 Topics:
-1. [[Installation|installation]]
-2. [[Configuration & Customization|configuration]]
+1. [[Installation]]
+2. [[Configuration & Customization|Configuration-&-Customization]]
 3. [[Project architecture|architecture]]
 4. [[Contributing|contributing]]
